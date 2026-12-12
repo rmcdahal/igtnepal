@@ -1,8 +1,0 @@
-[build]
-  publish = "docs"
-  command = "echo 'Static build ready'"
-
-[[headers]]
-  for = "/*"
-  [headers.values]
-    Access-Control-Allow-Origin = "*"

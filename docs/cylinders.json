@@ -11,8 +11,9 @@
         "color": "Crimson Red with White Embossed Ring",
         "test_pressure": "25-30 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Nepal Gas is one of the largest and oldest LPG bottling companies in Nepal. Standard 25.6mm clip-on neck is 100% compatible with Danish IGT A310i with Manometer and A235i Compact."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Nepal Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu Valley, Pokhara & Bagmati Province."
     },
     {
         "slug": "sugam-gas",
@@ -26,8 +27,9 @@
         "color": "Bright Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Sugam Gas cylinders feature standard Nepal NOC-certified self-closing valve nozzles, providing zero-leak airtight snap connection with IGT regulators."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Sugam Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu, Lalitpur, Bhaktapur & Central Nepal."
     },
     {
         "slug": "everest-gas",
@@ -41,8 +43,9 @@
         "color": "Deep Blue / Red Collar",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Everest Gas bottles are built to NS-533 standards. Danish IGT excess-flow auto shut-off completely secures Everest gas cylinders against kitchen hose cuts."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Everest Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Koshi Province, Kathmandu & Nationwide."
     },
     {
         "slug": "siddhartha-gas",
@@ -56,8 +59,9 @@
         "color": "Signal Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Widely used in Western Nepal and Terai corridor. 100% genuine fitment with IGT double-sealed rubber washer nozzle."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Siddhartha Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Lumbini Province, Butwal, Bhairahawa, Chitwan."
     },
     {
         "slug": "super-gas",
@@ -71,8 +75,9 @@
         "color": "Dark Red",
         "test_pressure": "25-30 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Standard 25.6mm nozzle valve. Highly recommended with IGT A310i with pressure gauge to monitor gas consumption and prevent premature cylinder swap."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Super Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Chitwan, Narayangarh, Hetauda & Central Terai."
     },
     {
         "slug": "baba-gas",
@@ -86,8 +91,9 @@
         "color": "Signal Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Baba Gas cylinders lock effortlessly into Danish IGT quick-connect collars with a single tactile click."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Baba Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu Valley, Pokhara & Chitwan."
     },
     {
         "slug": "surya-gas",
@@ -101,8 +107,9 @@
         "color": "Orange-Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Certified 100% compatible. Features seamless rubber O-ring seal compatibility to prevent hissing gas leaks at the neck."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Surya Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Eastern Nepal, Jhapa, Morang & Kathmandu."
     },
     {
         "slug": "om-gas",
@@ -116,8 +123,9 @@
         "color": "Cherry Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Popular in valley households. Direct snap fit with Danish IGT ergonomic on/off switch."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Om Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu, Nuwakot, Dhading."
     },
     {
         "slug": "koshi-gas",
@@ -131,8 +139,9 @@
         "color": "Brick Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Fully compatible with standard IGT domestic regulators and commercial 4.0 Bar hotel kitchen regulators."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Koshi Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Biratnagar, Dharan, Itahari & Eastern Terai."
     },
     {
         "slug": "grihalaxmi-gas",
@@ -146,8 +155,9 @@
         "color": "Ruby Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Top household cylinder brand in Pokhara. Zero leakage guaranteed when paired with Danish IGT EPDM gasket washers."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Grihalaxmi Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Pokhara Valley, Kaski, Tanahun, Syangja."
     },
     {
         "slug": "trishul-gas",
@@ -161,8 +171,9 @@
         "color": "Deep Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Fits all standard Trishul Gas cylinders seamlessly."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Trishul Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Gandaki Province & Pokhara."
     },
     {
         "slug": "manoj-gas",
@@ -176,8 +187,9 @@
         "color": "Standard LPG Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Standard NS 533 valve compatibility across all Manoj Gas domestic models."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Manoj Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Madhesh Province & Central Nepal."
     },
     {
         "slug": "shree-gas",
@@ -191,8 +203,9 @@
         "color": "Red with Yellow Crest",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "100% verified compatibility with IGT A310i domestic safety device."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Shree Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu Valley."
     },
     {
         "slug": "shreerang-gas",
@@ -206,8 +219,9 @@
         "color": "Maroon Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Locks perfectly into IGT auto shut-off regulators with full high-pressure burst containment."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Shreerang Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Janakpur, Mahottari, Dhanusha & Madhesh."
     },
     {
         "slug": "bhanu-gas",
@@ -221,8 +235,9 @@
         "color": "Signal Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Standard 25.6mm self-closing valve fits all IGT Denmark models."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Bhanu Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Tanahun, Gorkha, Lamjung & Pokhara."
     },
     {
         "slug": "chandi-gas",
@@ -236,8 +251,9 @@
         "color": "Crimson Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "100% verified fitment with Danish IGT regulators."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Chandi Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Dhading, Kathmandu & Chitwan."
     },
     {
         "slug": "himal-gas",
@@ -251,8 +267,9 @@
         "color": "Red with Blue Base",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Full compatibility guaranteed."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Himal Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Kathmandu Valley."
     },
     {
         "slug": "rapti-gas",
@@ -266,8 +283,9 @@
         "color": "Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "NOC verified standard compact nozzle fits IGT A310i seamlessly."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Rapti Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Dang, Banke, Bardiya & Lumbini."
     },
     {
         "slug": "royal-gas",
@@ -281,8 +299,9 @@
         "color": "Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Fully compatible with IGT Denmark regulators."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Royal Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Mid-Western Nepal & Terai."
     },
     {
         "slug": "gauri-gas",
@@ -296,7 +315,8 @@
         "color": "Deep Red",
         "test_pressure": "25 bar",
         "igt_compatible": true,
-        "recommended_sku": "IGT-A310I-NP",
-        "description": "Standard clip-on neck fits all IGT auto-cut regulators with 100% airtight seal."
+        "recommended_sku": "IGT-DK-REG",
+        "recommended_model": "A126i-M003",
+        "description": "Gauri Gas household cylinders use the standard 25.6 mm clip-on valve (NS 533). The IGT A126i-M003 regulator fits this valve. Sold mainly in: Sudurpashchim Province, Dhangadhi, Mahendranagar."
     }
 ]

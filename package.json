@@ -1,34 +1,36 @@
 {
   "name": "nepal-lpg-cylinders",
-  "version": "1.0.0",
-  "description": "Verified Nepali LPG cylinders dataset & Danish IGT gas regulator compatibility specifications (NS 533 standards)",
+  "version": "1.1.0",
+  "description": "Open dataset of 20 LPG cylinder brands in Nepal (NS 533 clip-on valve) and whether the IGT A126i-M003 gas regulator fits them",
   "main": "index.js",
+  "files": [
+    "index.js",
+    "docs/cylinders.json",
+    "README.md",
+    "LICENSE"
+  ],
   "scripts": {
-    "build": "echo 'Static docs ready'",
     "test": "node test.js"
   },
   "keywords": [
-    "igt-gas-regulator",
-    "gas-regulator-nepal",
-    "nepal-lpg",
-    "nepal-gas",
-    "lpg-cylinders-nepal",
+    "nepal",
+    "lpg",
+    "gas-cylinder",
+    "gas-regulator",
     "ns-533",
-    "auto-cut-gas-regulator",
-    "gas-safety-nepal"
+    "open-data"
   ],
   "author": {
     "name": "IGT Nepal",
-    "email": "im@rcdahal.com.np",
     "url": "https://igtnepal.com"
   },
-  "homepage": "https://igtnepal.com",
+  "homepage": "https://igtnepal.com/cylinder-compatibility",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/rmcdahal/igtnepal.git"
   },
   "bugs": {
-    "url": "https://igtnepal.com/replacement"
+    "url": "https://github.com/rmcdahal/igtnepal/issues"
   },
   "license": "MIT"
 }
